@@ -1,0 +1,31 @@
+.desktop {
+    background-color: #000000;
+    width: 100%;
+    min-width: 1440px;
+    min-height: 1024px;
+    position: relative;
+  }
+  
+  .desktop .img {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 1438px;
+    height: 807px;
+    aspect-ratio: 1.78;
+    object-fit: cover;
+  }
+  
+  .desktop .kisah-romantis {
+    position: absolute;
+    top: 607px;
+    left: 24px;
+    width: 679px;
+    font-family: "Alexandria-Regular", Helvetica;
+    font-weight: 400;
+    color: #000000;
+    font-size: 24px;
+    letter-spacing: 0;
+    line-height: normal;
+  }
+  
